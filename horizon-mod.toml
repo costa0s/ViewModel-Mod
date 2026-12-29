@@ -1,0 +1,9 @@
+id = "viewmodel"
+name = "View Model"
+version = "1.0.0"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
